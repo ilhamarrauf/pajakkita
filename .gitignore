@@ -1,0 +1,28 @@
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Data & index (dokumen besar jangan di-commit; simpan link di README)
+data/raw/*
+!data/raw/.gitkeep
+index/
+*.faiss
+*.npy
+*.parquet
+
+# Demo video besar (upload terpisah / link di README)
+demo/*.mp4
+
+# OS / editor
+.vscode/
+.DS_Store
+Thumbs.db

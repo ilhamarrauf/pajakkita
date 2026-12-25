@@ -417,7 +417,7 @@ class LocalRetriever(BaseRetriever):
         run_manager: Any = None,
     ) -> list[Document]:
         docs: list[Document] = []
-        for hit in search_multi(expand_queries(query), k=self.k):
+        for hit in expand_with_next_chunk(search_multi(expand_queries(query), k=self.k)):
             docs.append(
                 Document(
                     page_content=hit["text"],
@@ -441,23 +441,74 @@ def expand_queries(question: str) -> list[str]:
     if any(t in lower for t in ("lunasi", "melunasi", "setor", "menyetor", "bayar", "membayar")):
         variants.append(q + " tata cara penyetoran pelunasan PPh final")
 
+    subject_terms = ("cv", "firma", "perseroan", "koperasi", "badan usaha", "badan", "subjek", "siapa saja", "wajib pajak")
+    if any(t in lower for t in subject_terms) or "22 april 2026" in lower:
+        variants.append(
+            "PP 20/2026 Pasal 57 Wajib Pajak orang pribadi perseroan perorangan "
+            "koperasi syarat peredaran bruto"
+        )
+
     return list(dict.fromkeys(variants))
 
 
 def search_multi(queries: list[str], k: int = TOP_K, max_total: int = CONTEXT_K) -> list[dict[str, Any]]:
-    """Gabungkan hasil beberapa variasi query; tiap pasal maksimal satu chunk."""
+    """Gabungkan hasil beberapa variasi query dengan Reciprocal Rank Fusion (RRF).
+
+    Pasal yang muncul di beberapa varian query akan naik peringkat. Tiap pasal
+    hanya diwakili satu chunk (yang skor aslinya paling tinggi).
+    """
     best: dict[tuple[str, str], dict[str, Any]] = {}
-    order: list[tuple[str, str]] = []
+    rrf: dict[tuple[str, str], float] = {}
     for q in queries:
-        for hit in search(q, k=k):
+        for rank, hit in enumerate(search(q, k=k), start=1):
             m = hit["metadata"]
             key = (str(m["doc_label"]), str(m["pasal"]))
-            if key not in best:
+            rrf[key] = rrf.get(key, 0.0) + 1.0 / (60.0 + rank)
+            if key not in best or hit["score"] > best[key]["score"]:
                 best[key] = hit
-                order.append(key)
-            elif hit["score"] > best[key]["score"]:
-                best[key] = hit
+    order = sorted(rrf, key=lambda key: rrf[key], reverse=True)
     return [best[key] for key in order[:max_total]]
+
+
+@lru_cache(maxsize=1)
+def _chunks_by_pasal() -> dict[tuple[str, str], list[dict[str, Any]]]:
+    chunks, _ = load_index()
+    grouped: dict[tuple[str, str], list[dict[str, Any]]] = {}
+    for c in chunks:
+        m = c["metadata"]
+        grouped.setdefault((str(m["doc_label"]), str(m["pasal"])), []).append(c)
+    for items in grouped.values():
+        items.sort(key=lambda c: int(c["metadata"].get("chunk_index", 0)))
+    return grouped
+
+
+def expand_with_next_chunk(hits: list[dict[str, Any]], extra_limit: int = 4) -> list[dict[str, Any]]:
+    """Tambahkan chunk berikutnya dari pasal yang sama (ayat lanjutan) untuk hit teratas."""
+    grouped = _chunks_by_pasal()
+    result: list[dict[str, Any]] = []
+    seen: set[tuple[str, str, int]] = set()
+    extras = 0
+    for hit in hits:
+        m = hit["metadata"]
+        cur_idx = int(m.get("chunk_index", 0))
+        key = (str(m["doc_label"]), str(m["pasal"]))
+        cid = (key[0], key[1], cur_idx)
+        if cid not in seen:
+            seen.add(cid)
+            result.append(hit)
+        if extras < extra_limit:
+            for c in grouped.get(key, []):
+                nxt = int(c["metadata"].get("chunk_index", 0))
+                if nxt == cur_idx + 1:
+                    nid = (key[0], key[1], nxt)
+                    if nid not in seen:
+                        seen.add(nid)
+                        item = dict(c)
+                        item["score"] = hit.get("score", 0.0)
+                        result.append(item)
+                        extras += 1
+                    break
+    return result
 
 
 if __name__ == "__main__":

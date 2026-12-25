@@ -1,0 +1,9 @@
+-r requirements.txt
+
+# Development lokal (tidak di-install di Vercel)
+uvicorn>=0.30
+streamlit>=1.50
+fastembed>=0.10
+pandas>=2.0
+pypdf>=5.0
+websocket-client>=1.8

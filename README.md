@@ -1,99 +1,133 @@
 # PajakKita — Asisten Pajak UMKM
 
-Chatbot RAG (Retrieval-Augmented Generation) berbahasa Indonesia untuk menjawab pertanyaan pajak UMKM berdasarkan **dokumen resmi** (PP, PMK, panduan DJP), lengkap dengan sitasi pasal dan kalkulator PPh final 0,5%.
+Chatbot RAG (Retrieval-Augmented Generation) berbahasa Indonesia yang menjawab pertanyaan **PPh final UMKM 0,5%** hanya berdasarkan dokumen resmi — lengkap dengan sitasi pasal, memory percakapan, dan kalkulator pajak.
 
-> Status: **tahap awal (setup)**. Fitur dibangun bertahap; lihat bagian Roadmap.
+![Tampilan PajakKita](demo/ui_home_desktop.png)
 
 ## Masalah
 
-Pelaku UMKM orang pribadi di Indonesia sering bingung soal kewajiban PPh final 0,5%:
-- Apakah omzet saya kena pajak?
-- Berapa persen dan bagaimana hitungnya?
-- Omzet Rp500 juta pertama apakah benar bebas pajak?
-- Aturan mana yang berlaku sekarang?
+Pelaku UMKM di Indonesia sering bingung soal kewajiban PPh final 0,5%: apakah omzet saya kena pajak, berapa hitungnya, aturan mana yang berlaku. Model AI umum menjawab dari "hafalan" yang bisa kedaluwarsa (misalnya masih memakai aturan sebelum PP 20/2026). PajakKita menjawab dari dokumen resmi terbaru, menyebut pasalnya, dan menghitung dengan kalkulator.
 
-Model AI umum menjawab dari "hafalan" yang bisa kedaluwarsa (misalnya masih mengacu aturan lama sebelum PP 20/2026). PajakKita menjawab **hanya berdasarkan dokumen resmi terbaru** yang dikumpulkan, dengan sitasi pasal, dan menghitung dengan kalkulator.
+## Fitur
 
-## Rencana Fitur
+- **Retrieval hybrid (RAG)** — cosine similarity (embedding) + BM25 (kata kunci), digabung dengan RRF multi-query; 1 chunk per pasal + chunk tetangga untuk ayat lanjutan.
+- **Sitasi pasal** — setiap jawaban menyebut `[PP 20/2026 Pasal 57]` dsb.; UI menampilkan teks sumber yang diambil.
+- **Memory + query rewriting** — pertanyaan lanjutan ("kalau omzetnya Rp1 miliar?") ditulis ulang jadi pertanyaan mandiri dan dijawab dengan konteks riwayat.
+- **Tool kalkulator PPh final** — LangChain tool `hitung_pph_final` (deterministik) untuk orang pribadi (pengurang Rp500 juta) & badan; LLM wajib memanggil tool, bukan menghitung di kepala.
+- **Guardrail** — menjawab HANYA dari konteks; menolak sopan jika informasi tidak ada di dokumen.
+- **Web UI custom** — FastAPI + HTML/CSS/JS (tema burgundy, responsif, markdown jawaban, panel sumber).
+- **Evaluasi** — 20 soal uji (16 ber-sumber + 4 di luar dokumen).
 
-- [x] **Retrieval (RAG)** — cari paragraf/pasal relevan dari dokumen resmi
-- [x] **Chain** — susun jawaban berdasarkan konteks + sitasi (nama aturan + pasal)
-- [ ] **Memory** — ingat pertanyaan sebelumnya untuk follow-up
-- [ ] **Tool kalkulator PPh final** — hitung 0,5% x (omzet - 500 juta) untuk OP; cek batas Rp4,8 M/tahun
-- [x] **Guardrail** — prompt menolak jawaban di luar dokumen: "tidak ditemukan di dokumen"
-- [x] **UI Streamlit** — chat + daftar sumber
-- [ ] **Evaluasi** — 20 soal uji penuh (in-scope + out-of-scope), akurasi jawaban, ketepatan sitasi, perilaku menolak
+## Arsitektur
 
-## Sumber Data (rencana)
+```text
+Browser (web/ HTML/CSS/JS)
+   │  POST /api/ask {question, history}
+   ▼
+FastAPI (src/api.py)
+   │
+   ▼
+Chain (src/chain.py)
+   ├─ query rewriting (jika ada history)
+   ├─ LocalRetriever (src/retrieval.py)
+   │     ├─ multi-query expansion
+   │     ├─ hybrid: cosine embedding + BM25
+   │     ├─ RRF fusion, maks 1 chunk/pasal
+   │     └─ neighbor chunk (ayat lanjutan)
+   ├─ prompt anti-halusinasi + sitasi
+   ├─ LLM (Claude Sonnet 5 via Kenari) + tool hitung_pph_final
+   └─ jawaban + daftar sumber
+```
 
-Dokumen resmi publik, disimpan dengan tanggal unduh & tanggal berlaku:
-- PP 55/2022 (JDIH Kemenkeu/BPK)
-- PP 20/2026 (perubahan PP 55/2022, JDIH/pajak.go.id)
-- PMK 164/2023
-- Panduan/artikel resmi `pajak.go.id`
+## Hasil Evaluasi
 
-> Aturan pajak bisa berubah. Jawaban PajakKita **bukan nasihat pajak pribadi**; selalu cek ke DJP/KPP atau konsultan pajak untuk keputusan resmi.
+**Retrieval (16 soal ber-sumber, 482 chunk):** Hit@1 50% · Hit@3 62.5% · Hit@5 93.8% · Hit@6 **100%** (dengan boost dokumen & RRF).
 
-## Stack
+**End-to-end chain (20 soal, model Claude Sonnet 5):**
 
-- Python 3.14
-- LangChain + `langchain-openai` (endpoint OpenAI-compatible Kenari: `https://kenari.id/v1`)
-- Embedding: `sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2` via `fastembed` (lokal, gratis; default) — bisa diganti `text-embedding-3-small` via Kenari lewat `EMBEDDING_BACKEND=kenari` (butuh saldo)
-- Streamlit untuk UI
-- Git / GitHub untuk kode
+| Metrik | Hasil |
+|---|---|
+| Error | 0/20 |
+| Jawaban in-scope menyertakan sitasi | 16/16 |
+| Soal hitungan (Q11–Q15) angka benar | 5/5 |
+| Soal di luar dokumen ditolak | 3/4 penuh, 1/4 (Q19) menjawab info historis + menegaskan tidak bisa memastikan kondisi saat ini |
+| Rata-rata latency | ±14.7 detik |
 
-## Cara Menjalankan (tahap setup)
+Catatan: test set kecil (20 soal) dan dipakai untuk tuning, jadi angka ini adalah evaluasi awal, bukan klaim generalisasi.
 
-1. Pastikan `.env` sudah dibuat dari `.env.example`, lalu isi `KENARI_API_KEY` (key dari dashboard <https://kenari.id>; jangan pernah commit key ke GitHub).
-2. Aktivasi virtual environment:
-   - PowerShell: `.\.venv\Scripts\Activate.ps1`
-   - CMD: `.venv\Scripts\activate.bat`
-3. Tes koneksi:
+## Teknologi
+
+- Python 3.14, FastAPI, Uvicorn
+- LangChain (`langchain-core`, `langchain-openai`)
+- Embedding lokal: `fastembed` + `sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2` (default lokal); bisa diganti `text-embedding-3-small` via Kenari (`EMBEDDING_BACKEND=kenari`, butuh saldo).
+- LLM: `claude-sonnet-5` via [Kenari](https://kenari.id) (endpoint OpenAI-compatible).
+- Retrieval: `rank-bm25` + numpy cosine.
+- Frontend: HTML/CSS/JS custom + `marked` (markdown lokal di `web/vendor/`).
+
+## Menjalankan Lokal
+
+1. Buat & aktifkan venv, lalu install dependensi lokal:
    ```bash
-   python src/check_connection.py
+   python -m venv .venv
+   .venv\Scripts\python.exe -m pip install -r requirements-dev.txt
    ```
-
-Kalau langkah [1/3] dan [2/3] mengeluarkan OK, koneksi LLM sudah siap untuk tahap berikutnya (retrieval).
-
-## Cara Menjalankan Aplikasi
-
-1. Bangun index dokumen (sekali saja; model embedding lokal ~220 MB akan diunduh otomatis ke `~/.cache/pajakkita_fastembed`):
+2. Salin `.env.example` → `.env`, isi `KENARI_API_KEY` (key `kn-...`). Default lokal memakai `EMBEDDING_BACKEND=local` (gratis).
+3. Bangun index dokumen (sekali; model embedding lokal ~220 MB diunduh otomatis ke `~/.cache/pajakkita_fastembed`):
    ```bash
    .venv\Scripts\python.exe src\retrieval.py
    ```
-2. Jalankan UI Streamlit:
+4. Jalankan web:
    ```bash
-   .venv\Scripts\python.exe -m streamlit run src\app.py
+   .venv\Scripts\python.exe -m uvicorn src.api:app --reload --port 8000
    ```
-3. Buka alamat lokal yang muncul di terminal (biasanya `http://localhost:8501`).
-4. (Opsional) Cek kualitas retrieval saja tanpa LLM:
+   Buka `http://127.0.0.1:8000`.
+5. (Opsional) Evaluasi:
    ```bash
    .venv\Scripts\python.exe src\test_retrieval.py
+   .venv\Scripts\python.exe src\evaluate_chain.py
    ```
+
+Versi Streamlit lama masih ada di `src/app.py` (tidak dipakai untuk demo utama).
+
+## Deploy (Vercel — gratis)
+
+- Root project sudah menyediakan `main.py` (entrypoint FastAPI) dan `requirements.txt` ramping.
+- Environment variables di Vercel:
+  - `KENARI_API_KEY` (secret)
+  - `KENARI_BASE_URL=https://kenari.id/v1`
+  - `KENARI_MODEL=claude-sonnet-5`
+  - `EMBEDDING_BACKEND=kenari`
+  - `KENARI_EMBED_MODEL=text-embedding-3-small`
+  - `CONTEXT_K=12`, `TOP_K=6`
+- Penting: untuk mode `EMBEDDING_BACKEND=kenari`, index harus dibangun ulang dengan model embedding Kenari (`python src/retrieval.py --force`) dan folder `index/` ikut di-deploy. Endpoint embeddings Kenari dibayar dari saldo (tidak termasuk kuota paket chat).
 
 ## Struktur Folder
 
 ```
-PajakKita/
-├── README.md
-├── requirements.txt
-├── .gitignore
-├── .env.example
-├── data/raw/          # dokumen sumber (PDF/teks)
-├── notebooks/         # eksperimen & evaluasi
+├── main.py                # entrypoint FastAPI untuk Vercel
+├── requirements.txt       # dependensi runtime (ramping)
+├── requirements-dev.txt   # tambahan untuk lokal
 ├── src/
-│   └── check_connection.py
-├── report/            # laporan project
-├── slides/            # slide presentasi
-└── demo/              # video demo cadangan
+│   ├── api.py             # FastAPI endpoints + serve web/
+│   ├── chain.py           # memory, rewrite, prompt, tool calling
+│   ├── retrieval.py       # chunking, hybrid search, RRF, retriever LangChain
+│   ├── embeddings.py      # backend embedding lokal/Kenari
+│   ├── calculator.py      # LangChain tool hitung_pph_final
+│   ├── config.py          # env + metadata dokumen
+│   ├── evaluate_chain.py  # evaluasi end-to-end 20 soal
+│   ├── test_retrieval.py  # evaluasi retrieval
+│   └── ...
+├── web/                   # frontend custom (HTML/CSS/JS, burgundy)
+├── index/                 # chunks.jsonl + embeddings.npy + meta.json
+├── data/                  # dokumen teks, sumber, soal uji, hasil evaluasi
+└── demo/                  # screenshot & (nanti) video demo
 ```
 
-## Roadmap
+## Sumber Data
 
-1. Setup repo + tes koneksi API (sekarang)
-2. Kumpulkan & ekstrak dokumen pajak resmi + tulis soal uji
-3. Bangun retrieval (chunking per pasal + embeddings + vector store)
-4. Chain RAG + sitasi + UI Streamlit
-5. Memory + guardrail
-6. Tool kalkulator PPh + (opsional) agent
-7. Evaluasi, README final, laporan, slide, demo
+- PP No. 55 Tahun 2022 tentang Penyesuaian Pengaturan di Bidang Pajak Penghasilan
+- PP No. 20 Tahun 2026 tentang Perubahan atas PP No. 55 Tahun 2022 (berlaku 22 April 2026)
+- PMK No. 164 Tahun 2023 tentang Tata Cara Pengenaan PPh atas Penghasilan dari Usaha Wajib Pajak dengan Peredaran Bruto Tertentu
+- URL & tanggal unduh: `data/sources.json`
+
+> Aturan pajak bisa berubah. PajakKita **bukan nasihat pajak resmi**; untuk keputusan resmi cek ke DJP/KPP.

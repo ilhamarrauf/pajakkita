@@ -22,6 +22,10 @@ index/
 # Demo video besar (upload terpisah / link di README)
 demo/*.mp4
 
+# Temporary browser profiles dari screenshot test
+demo/edge_profile*/
+demo/edge_cdp/
+
 # OS / editor
 .vscode/
 .DS_Store

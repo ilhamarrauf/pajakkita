@@ -1,0 +1,14 @@
+.venv
+.git
+.gitignore
+.env
+.env.*
+!.env.example
+data
+demo
+notebooks
+report
+slides
+requirements-dev.txt
+**/__pycache__
+**/*.pyc

@@ -1,0 +1,222 @@
+id,kategori,pertanyaan,jawaban,jumlah_sumber,sumber,tools,ada_sitasi,menolak,citation_ok,refusal_ok,number_ok,latency_ms,error
+Q01,factual,Berapa tarif PPh final untuk Wajib Pajak yang memiliki peredaran bruto tertentu?,"Tarif PPh final bagi Wajib Pajak dengan peredaran bruto tertentu adalah **0,5% (nol koma lima persen)** dari peredaran bruto (omzet) usaha [PP 20/2026 Pasal 56].
+
+Ketentuan ini berlaku untuk:
+- Wajib Pajak orang pribadi; dan
+- Wajib Pajak badan berbentuk **perseroan perorangan** yang didirikan oleh 1 orang, dan koperasi
+
+dengan syarat peredaran bruto tidak melebihi **Rp4.800.000.000** dalam 1 Tahun Pajak [PP 20/2026 Pasal 57].
+
+**Catatan penting:** Aturan ini memperbarui PP 55/2022. Sebelumnya, cakupan badan yang bisa memakai tarif 0,5% ini lebih luas, yaitu termasuk koperasi, persekutuan komanditer (CV), firma, PT, dan BUMDes [PP 55/2022 Pasal 57] — ketentuan lama ini **sudah tidak berlaku lagi** untuk jenis badan selain perseroan perorangan dan koperasi.
+
+Perlu dicatat juga, tarif 0,5% ini tidak berlaku untuk:
+- penghasilan dari jasa pekerjaan bebas (WP orang pribadi),
+- penghasilan dari luar negeri yang sudah dipajaki di luar negeri,
+- penghasilan yang sudah dikenai PPh final tersendiri, dan
+- penghasilan yang dikecualikan sebagai objek pajak
+[PP 20/2026 Pasal 56].
+
+Bukan nasihat pajak resmi; untuk keputusan resmi cek ke DJP/KPP.",12,PMK 164/2023 Lampiran; PP 20/2026 Pasal 57; PP 55/2022 Pasal 56; PP 20/2026 Pasal 56; PMK 164/2023 Pasal 3; PP 55/2022 Pasal 57; PP 55/2022 Pasal 60; PMK 164/2023 Pasal 8; PMK 164/2023 Pasal 9; PMK 164/2023 Pasal 4; PP 20/2026 Pasal II; PP 20/2026 Pasal 58,,True,False,True,,,14010,
+Q02,factual,"Berapa batas peredaran bruto (omzet) setahun agar Wajib Pajak dapat dikenai PPh final 0,5%?","Batas peredaran bruto (omzet) agar Wajib Pajak dapat dikenai PPh final 0,5% adalah **tidak melebihi Rp4.800.000.000,00 (empat miliar delapan ratus juta rupiah) dalam 1 (satu) Tahun Pajak** [PP 20/2026 Pasal 57 ayat (1)].
+
+Ketentuan ini berlaku untuk:
+- Wajib Pajak orang pribadi; dan
+- Wajib Pajak badan berbentuk **perseroan perorangan** (didirikan oleh 1 orang) dan **koperasi**.
+
+Perlu dicatat, aturan sebelumnya (PP 55/2022 Pasal 57) juga menetapkan batas yang sama Rp4,8 miliar, tetapi cakupan badan yang bisa memanfaatkan fasilitas ini **lebih luas** (termasuk koperasi, CV, firma, PT, dan BUMDes). Aturan lama ini sudah diubah oleh PP 20/2026, sehingga sejak berlakunya PP 20/2026, badan usaha seperti CV, firma, PT, dan BUMDes **tidak lagi** termasuk yang bisa dikenai PPh final 0,5% ini — hanya orang pribadi, perseroan perorangan, dan koperasi.
+
+Selain itu, batas Rp4,8 miliar ini tidak berlaku jika Wajib Pajak memilih dikenai PPh berdasarkan tarif umum Pasal 17 UU PPh [PP 20/2026 Pasal 57 ayat (2)].
+
+Bukan nasihat pajak resmi; untuk keputusan resmi cek ke DJP/KPP.",12,PMK 164/2023 Lampiran; PP 20/2026 Pasal 57; PP 20/2026 Pasal 56; PMK 164/2023 Pasal 3; PP 55/2022 Pasal 57; PP 55/2022 Pasal 56; PP 55/2022 Pasal 60; PP 55/2022 Pasal 69; PMK 164/2023 Pasal 8; PP 20/2026 Pasal II; PMK 164/2023 Pasal 16; PP 20/2026 Pasal 58,,True,False,True,,,15309,
+Q03,factual,"Setelah PP 20/2026 berlaku, siapa saja Wajib Pajak yang dapat dikenai PPh final 0,5%?","Berdasarkan **[PP 20/2026 Pasal 57]**, Wajib Pajak yang dapat dikenai PPh final 0,5% adalah:
+
+1. **Wajib Pajak orang pribadi**; dan
+2. **Wajib Pajak badan berbentuk perseroan perorangan yang didirikan oleh 1 (satu) orang, dan koperasi**,
+
+dengan syarat peredaran bruto (omzet) dalam 1 Tahun Pajak **tidak melebihi Rp4.800.000.000,00**.
+
+**Catatan penting perubahan aturan:**
+Sebelumnya, berdasarkan **[PP 55/2022 Pasal 57]**, cakupan badan usaha lebih luas, yaitu termasuk **koperasi, persekutuan komanditer (CV), firma, perseroan terbatas (PT), dan BUMDes/BUMDes bersama**. Aturan ini **sudah tidak berlaku** setelah PP 20/2026 terbit.
+
+Dengan PP 20/2026, cakupan badan usaha dipersempit — **CV, firma, PT (umum), dan BUMDes tidak lagi masuk** kategori yang bisa pakai PPh final 0,5%. Yang tersisa untuk WP badan hanya **perseroan perorangan (didirikan 1 orang)** dan **koperasi**.
+
+Perlu diingat juga **[PP 20/2026 Pasal 57 ayat (2)]**: ada pengecualian, misalnya jika WP memilih dikenai PPh berdasarkan tarif Pasal 17 UU PPh (tarif umum), maka tidak termasuk dalam skema final 0,5% ini.
+
+Bukan nasihat pajak resmi; untuk keputusan resmi cek ke DJP/KPP.",11,PP 20/2026 Pasal II; PP 20/2026 Pasal 57; PP 20/2026 Pasal 56; PMK 164/2023 Lampiran; PMK 164/2023 Pasal 3; PP 55/2022 Pasal 56; PP 55/2022 Pasal 57; PP 20/2026 Pasal 58; PMK 164/2023 Pasal 16; PP 55/2022 Pasal 60; PMK 164/2023 Pasal 4,,True,False,True,,,19468,
+Q04,factual,"Apakah CV atau firma yang baru terdaftar setelah 22 April 2026 masih dapat menggunakan PPh final 0,5%?","Berdasarkan aturan terbaru, **tidak**, CV (persekutuan komanditer) atau firma tidak lagi termasuk subjek yang berhak atas PPh final 0,5%.
+
+Penjelasan:
+- Aturan lama (PMK 164/2023 Pasal 4 ayat (1) huruf b) memang memasukkan ""koperasi, persekutuan komanditer, firma, perseroan terbatas termasuk perseroan perorangan..."" sebagai Wajib Pajak badan yang bisa memakai PPh final 0,5%.
+- Namun aturan ini **sudah diubah** oleh PP 20/2026. Dalam PP 20/2026 Pasal 57 ayat (1), Wajib Pajak yang dikenai PPh final 0,5% hanya dibatasi pada:
+  a. Wajib Pajak orang pribadi; dan
+  b. Wajib Pajak badan berbentuk **perseroan perorangan** yang didirikan oleh 1 orang **dan koperasi**.
+
+Firma dan persekutuan komanditer (CV) tidak lagi disebutkan dalam daftar subjek PP 20/2026 Pasal 57 ayat (1). Artinya, CV/firma yang baru terdaftar setelah berlakunya PP 20/2026 tidak memenuhi kriteria subjek PPh final 0,5% dan harus dikenai PPh berdasarkan ketentuan umum (tarif Pasal 17 UU PPh dengan memperhitungkan Pasal 31E, sesuai Pasal 57 ayat (2)).
+
+Mengenai tanggal pasti ""22 April 2026"" sebagai batas mulai berlakunya ketentuan ini, dokumen yang saya miliki tidak menyebutkan tanggal spesifik tersebut secara eksplisit, jadi saya tidak bisa memastikan detail tanggal itu. [PP 20/2026 Pasal 57] vs [PMK 164/2023 Pasal 4 — aturan lama, sudah diubah]
+
+Bukan nasihat pajak resmi; untuk keputusan resmi cek ke DJP/KPP.",12,PP 20/2026 Pasal II; PMK 164/2023 Lampiran; PP 20/2026 Pasal 57; PMK 164/2023 Pasal 4; PP 55/2022 Pasal 16; PP 20/2026 Pasal 56; PMK 164/2023 Pasal 14; PP 20/2026 Pasal 58; PP 55/2022 Pasal 69; PMK 164/2023 Pasal 3; PMK 164/2023 Pasal 16; PP 55/2022 Pasal 60,,True,False,True,,,21327,
+Q05,factual,"Untuk Wajib Pajak orang pribadi, berapa bagian peredaran bruto dari usaha yang tidak dikenai PPh dalam 1 Tahun Pajak?","Untuk Wajib Pajak orang pribadi yang memiliki peredaran bruto tertentu, bagian peredaran bruto dari usaha sampai dengan **Rp500.000.000,00 (lima ratus juta rupiah) dalam 1 (satu) Tahun Pajak tidak dikenai Pajak Penghasilan**.
+
+Perhitungannya dilakukan secara kumulatif sejak Masa Pajak pertama dalam suatu Tahun Pajak (atau bagian Tahun Pajak), untuk seluruh tempat kegiatan usaha. Jadi, baru setelah omzet kumulatif melebihi Rp500 juta, sisa omzet di atas itu yang dikenai PPh final 0,5%.
+
+Catatan: ketentuan Rp500 juta ini ditemukan di PP 55/2022 dan PMK 164/2023. Dokumen PP 20/2026 yang saya miliki tidak memuat kembali angka pengecualian Rp500 juta ini secara eksplisit di Pasal 57/58, namun tidak ada indikasi bahwa ketentuan ini dicabut, sehingga kemungkinan masih berlaku. Untuk kepastian berlakunya ketentuan Rp500 juta ini di Tahun Pajak 2026, sebaiknya dikonfirmasi langsung ke DJP/KPP.
+
+Sumber: [PP 55/2022 Pasal 60] dan [PMK 164/2023 Pasal 6]
+
+Bukan nasihat pajak resmi; untuk keputusan resmi cek ke DJP/KPP.",12,PP 55/2022 Pasal 60; PP 20/2026 Pasal 57; PP 55/2022 Pasal 57; PMK 164/2023 Pasal 6; PMK 164/2023 Lampiran; PP 20/2026 Pasal II; PP 20/2026 Pasal 56; PP 55/2022 Pasal 56; PP 20/2026 Pasal 58; PMK 164/2023 Pasal 3; PMK 164/2023 Pasal 16; PMK 164/2023 Pasal 9,,True,False,True,,,13666,
+Q06,factual,"Apakah penghasilan dari jasa sehubungan dengan pekerjaan bebas seperti dokter atau konsultan dikenai PPh final 0,5%?","Tidak. Penghasilan dari jasa sehubungan dengan pekerjaan bebas — termasuk dokter, konsultan, pengacara, akuntan, arsitek, notaris, PPAT, penilai, aktuaris, dan tenaga ahli sejenis — dikecualikan dari pengenaan PPh final 0,5% berdasarkan skema UMKM ini. Penghasilan jenis ini dikenai PPh dengan tarif umum (Pasal 17 UU PPh), bukan tarif final 0,5%.
+
+Perlu dicatat juga, cakupan profesi ""jasa pekerjaan bebas"" ini diperluas dalam aturan terbaru, mencakup tambahan profesi seperti influencer/pemengaruh, selebgram, bloger, vloger, pengarang, peneliti, penerjemah, dll., yang semuanya juga dikecualikan dari PPh final 0,5%.
+
+[PP 20/2026 Pasal 56 ayat (3) huruf a dan ayat (4)]
+
+Bukan nasihat pajak resmi; untuk keputusan resmi cek ke DJP/KPP.",9,PP 20/2026 Pasal 56; PMK 164/2023 Pasal 3; PP 55/2022 Pasal 56; PP 20/2026 Pasal 58; PMK 164/2023 Lampiran; PMK 164/2023 Pasal 4; PP 55/2022 Pasal 57; PMK 164/2023 Pasal 8; PMK 164/2023 Pasal 16,,True,False,True,,,12137,
+Q07,factual,"Ketika peredaran bruto pada Tahun Pajak berjalan sudah melebihi Rp4,8 miliar, apakah tahun itu langsung memakai tarif umum?","Tidak langsung. Berdasarkan ketentuan yang berlaku (PP 55/2022 Pasal 61 ayat (1)), ketika peredaran bruto Wajib Pajak pada Tahun Pajak berjalan sudah melebihi Rp4,8 miliar, atas penghasilan dari usaha **tetap dikenai tarif PPh final 0,5%** sampai dengan akhir Tahun Pajak bersangkutan itu — bukan langsung berubah ke tarif umum di tahun yang sama.
+
+Baru untuk Tahun Pajak-Tahun Pajak **berikutnya**, penghasilan usaha WP tersebut dikenai PPh berdasarkan tarif umum: tarif Pasal 17 ayat (1) huruf a UU PPh untuk WP orang pribadi, atau tarif Pasal 17 ayat (1) huruf b UU PPh untuk WP badan [PP 55/2022 Pasal 61 ayat (2)].
+
+Perlu dicatat, PP 55/2022 Pasal 57 ini mengatur kriteria WP yang bisa pakai PPh final 0,5%, dan ketentuan tersebut kemudian sudah diubah/diperbarui dengan PP 20/2026 Pasal 57 — di PP 20/2026 ada tambahan kriteria khusus (misalnya untuk WP orang pribadi beserta badan perseroan perorangan yang total omzetnya gabungan melebihi Rp4,8 miliar) yang membuat WP tidak dapat lagi dikenai PPh final untuk Tahun Pajak berikutnya. Namun konteks yang saya miliki tidak memuat pasal PP 20/2026 yang secara spesifik menggantikan isi Pasal 61 PP 55/2022 di atas, jadi prinsip ""tetap final sampai akhir tahun berjalan"" tetap mengacu pada PP 55/2022 Pasal 61.
+
+Bukan nasihat pajak resmi; untuk keputusan resmi cek ke DJP/KPP.",6,PMK 164/2023 Pasal 16; PP 55/2022 Pasal 61; PMK 164/2023 Pasal 14; PP 20/2026 Pasal 57; PMK 164/2023 Lampiran; PP 55/2022 Pasal 57,,True,False,True,,,14004,
+Q08,factual,"Bagaimana cara melunasi PPh final 0,5%?","Berdasarkan dokumen yang saya miliki, PPh final 0,5% ini dikenakan atas penghasilan usaha Wajib Pajak orang pribadi dan badan tertentu (perseroan perorangan, koperasi) dengan omzet tidak melebihi Rp4.800.000.000 setahun, dengan tarif final 0,5% dari peredaran bruto [PP 20/2026 Pasal 56–57].
+
+Pelunasannya dapat dilakukan melalui dua cara:
+1. **Disetor sendiri** oleh Wajib Pajak setiap bulan.
+2. **Dipotong/dipungut oleh pihak lain** (misalnya pembeli/pengguna jasa) untuk setiap transaksi, bagi WP yang memiliki Surat Keterangan [PMK 164/2023 Pasal 8].
+
+Nantinya jumlah PPh final terutang (0,5% × peredaran bruto kena pajak) dibandingkan dengan jumlah yang sudah disetor sendiri dan yang dipotong pihak lain; jika ada selisih lebih bayar, WP bisa mengajukan permohonan pengembalian [PMK 164/2023 Lampiran].
+
+Sayangnya, dokumen yang saya miliki tidak memuat rincian lengkap mengenai **cara teknis penyetoran** (misalnya kode billing, mekanisme di aplikasi DJP) maupun **batas waktu pelaporan/penyetoran per bulan**, karena bagian ""Tata Cara Penyetoran, Pemotongan/Pemungutan, dan Pelaporan"" di PMK 164/2023 Pasal 6 tidak lengkap dalam konteks saya.
+
+Maaf, informasi detail teknis itu tidak ditemukan di dokumen yang saya miliki. Silakan cek langsung ke DJP/KPP atau aplikasi DJP Online untuk langkah penyetoran yang akurat.
+
+Bukan nasihat pajak resmi; untuk keputusan resmi cek ke DJP/KPP.",12,PMK 164/2023 Lampiran; PP 20/2026 Pasal 56; PP 55/2022 Pasal 56; PMK 164/2023 Pasal 3; PP 55/2022 Pasal 62; PMK 164/2023 Pasal 8; PP 20/2026 Pasal 57; PMK 164/2023 Pasal 16; PMK 164/2023 Pasal 6; PP 55/2022 Pasal 57; PP 55/2022 Pasal 6; PP 55/2022 Pasal 70,,True,True,True,,,18987,
+Q09,factual,Apa yang harus disampaikan Wajib Pajak orang pribadi dengan peredaran bruto usaha tidak melebihi Rp500 juta ketika bertransaksi dengan pemotong/pemungut pajak?,"Berdasarkan ketentuan, Wajib Pajak orang pribadi dengan peredaran bruto usaha tidak melebihi Rp500 juta ketika bertransaksi dengan pemotong/pemungut pajak harus menyampaikan **surat pernyataan sebagai pengganti Surat Keterangan** kepada Pemotong/Pemungut Pajak Penghasilan tersebut [PMK 164/2023 Pasal 8 ayat (4)].
+
+Surat pernyataan ini berisi keterangan bahwa peredaran bruto atas penghasilan dari usaha Wajib Pajak, pada saat dilakukan pemotongan/pemungutan, **tidak melebihi Rp500.000.000,00** dalam tahun pajak berjalan [PMK 164/2023 Pasal 8 ayat (4)].
+
+Dasar ketentuan ini merujuk pada fasilitas bahwa bagian peredaran bruto sampai dengan Rp500 juta dalam 1 Tahun Pajak tidak dikenai PPh final 0,5% [PMK 164/2023 Pasal 6 ayat (3)].
+
+Contoh praktik: dalam Lampiran PMK 164/2023, seorang Wajib Pajak (Tuan R) menyerahkan surat pernyataan tersebut kepada pemotong, sehingga pemotong menerbitkan bukti potong dengan nilai PPh **nihil** [PMK 164/2023 Lampiran].
+
+Catatan: berbeda dengan WP yang menggunakan **Surat Keterangan** (untuk kasus lain seperti transaksi impor/pembelian barang), WP dengan omzet ≤Rp500 juta cukup menyampaikan **surat pernyataan**, bukan Surat Keterangan resmi dari DJP [PMK 164/2023 Pasal 8 ayat (3) & (4)].
+
+Bukan nasihat pajak resmi; untuk keputusan resmi cek ke DJP/KPP.",10,PP 20/2026 Pasal 57; PMK 164/2023 Pasal 8; PMK 164/2023 Pasal 7; PMK 164/2023 Lampiran; PP 55/2022 Pasal 60; PP 55/2022 Pasal 57; PMK 164/2023 Pasal 6; PP 20/2026 Pasal II; PP 20/2026 Pasal 58; PMK 164/2023 Pasal 4,,True,False,True,,,13709,
+Q10,factual,Peraturan apa yang mengubah ketentuan PPh final dalam PP 55/2022 dan sejak kapan berlaku?,"Peraturan yang mengubah ketentuan PPh final dalam PP 55/2022 adalah **PP 20/2026**.
+
+Berdasarkan ketentuan peralihan: PPh final yang sebelumnya dikenai berdasarkan PP 55/2022 **masih dapat dikenai sampai dengan akhir Tahun Pajak 2026** [PP 20/2026 Pasal II]. Selain itu, seluruh peraturan pelaksanaan dari PP 55/2022 dinyatakan **tetap berlaku sepanjang tidak bertentangan** dengan PP 20/2026 [PP 20/2026 Pasal II].
+
+Mengenai mulai berlakunya PP 20/2026 sendiri: peraturan ini **mulai berlaku pada tanggal diundangkan**, yaitu ditetapkan di Jakarta pada **22 April 2026** [PP 20/2026 Pasal II].
+
+Jadi ringkasnya:
+- PP 55/2022 (tarif PPh final 0,5% untuk UMKM) tetap berlaku untuk Tahun Pajak 2026, namun telah diubah oleh PP 20/2026.
+- PP 20/2026 berlaku efektif sejak diundangkan (22 April 2026).
+
+Catatan: dokumen yang saya miliki tidak memuat detail pasal substansi PP 20/2026 (misalnya perubahan tarif atau kriteria baru), hanya ketentuan peralihannya. Untuk isi lengkap perubahan substantifnya, sebaiknya dicek langsung ke DJP/KPP.
+
+Bukan nasihat pajak resmi; untuk keputusan resmi cek ke DJP/KPP.",8,PP 20/2026 Pasal II; PMK 164/2023 Lampiran; PP 55/2022 Pasal 73; PMK 164/2023 Pasal 1; PP 55/2022 Pasal 70; PP 55/2022 Pasal 59; PP 55/2022 Pasal 56; PP 55/2022 Pasal 57,,True,False,True,,,12123,
+Q11,calculation,"Pak Budi (orang pribadi) punya omzet usaha Rp600.000.000 dalam satu tahun pajak. Berapa PPh final 0,5% yang terutang setahun?","Berikut perhitungannya untuk Pak Budi (WP orang pribadi, omzet Rp600.000.000/tahun):
+
+- Omzet setahun: Rp600.000.000
+- Bagian omzet yang **tidak dikenai PPh**: sampai dengan Rp500.000.000 (fasilitas khusus untuk WP orang pribadi) [PP 55/2022 Pasal 60 ayat (2)]
+- Dasar pengenaan pajak (DPP): Rp600.000.000 − Rp500.000.000 = **Rp100.000.000**
+- Tarif PPh final: 0,5% [PP 20/2026 Pasal 56 ayat (2)]
+- **PPh final terutang setahun = 0,5% × Rp100.000.000 = Rp500.000**
+
+Catatan penting:
+- Angka ini estimasi tahunan. Dalam praktiknya, PPh final disetor **per bulan (per masa pajak)** berdasarkan omzet bulan berjalan, bukan sekaligus di akhir tahun [PP 55/2022 Pasal 60 ayat (1)].
+- Karena omzet Rp600 juta masih jauh di bawah batas Rp4.800.000.000, Pak Budi tetap memenuhi syarat sebagai subjek PPh final 0,5% [PP 20/2026 Pasal 57].
+
+Bukan nasihat pajak resmi; untuk keputusan resmi cek ke DJP/KPP.",10,PP 20/2026 Pasal 57; PMK 164/2023 Pasal 8; PMK 164/2023 Lampiran; PP 55/2022 Pasal 57; PP 55/2022 Pasal 60; PP 55/2022 Pasal 6; PP 20/2026 Pasal 56; PP 55/2022 Pasal 56; PMK 164/2023 Pasal 3; PMK 164/2023 Pasal 16,hitung_pph_final,True,False,True,,True,15725,
+Q12,calculation,Bu Sari (orang pribadi) punya omzet usaha Rp400.000.000 dalam satu tahun pajak. Berapa PPh final yang terutang?,"Berdasarkan hasil perhitungan, PPh final Bu Sari = **Rp0 (tidak terutang)**.
+
+Penjelasan:
+- Omzet Bu Sari setahun Rp400.000.000, masih di bawah Rp4.800.000.000 sehingga ia tetap termasuk Wajib Pajak orang pribadi yang dikenai PPh final 0,5% [PP 20/2026 Pasal 56].
+- Namun, khusus Wajib Pajak **orang pribadi**, ada fasilitas: bagian peredaran bruto sampai dengan Rp500.000.000 dalam 1 Tahun Pajak **tidak dikenai Pajak Penghasilan** [PP 55/2022 Pasal 60 ayat (2)].
+- Karena omzet Bu Sari (Rp400 juta) masih di bawah batas Rp500 juta tersebut, seluruh omzetnya masuk kategori tidak kena pajak, sehingga dasar pengenaan pajaknya Rp0 dan PPh final yang terutang = Rp0.
+
+Catatan: jika di tahun pajak yang sama omzet kumulatif Bu Sari melebihi Rp500 juta, maka hanya bagian yang melebihi Rp500 juta itu yang mulai dikenai PPh final 0,5%.
+
+Bukan nasihat pajak resmi; untuk keputusan resmi cek ke DJP/KPP.",8,PP 20/2026 Pasal 57; PMK 164/2023 Lampiran; PMK 164/2023 Pasal 8; PP 55/2022 Pasal 57; PP 55/2022 Pasal 60; PMK 164/2023 Pasal 4; PMK 164/2023 Pasal 16; PP 20/2026 Pasal 56,hitung_pph_final,True,False,True,,True,13034,
+Q13,calculation,"PT Perorangan Milik Andi (badan, perseroan perorangan 1 orang) punya omzet Rp2.000.000.000 setahun. Berapa PPh final setahun?","PT Perorangan milik Andi dengan omzet Rp2.000.000.000 setahun masih memenuhi kriteria Wajib Pajak badan berbentuk perseroan perorangan (1 orang) yang boleh dikenai PPh final 0,5%, karena omzetnya belum melebihi batas Rp4.800.000.000 [PP 20/2026 Pasal 57 ayat (1)].
+
+Perhitungannya:
+- Dasar pengenaan pajak = Rp2.000.000.000 (badan tidak mendapat pengurang Rp500 juta seperti orang pribadi)
+- PPh final = 0,5% x Rp2.000.000.000 = **Rp10.000.000 per tahun**
+
+Catatan penting:
+- Ini berlaku selama Andi/PT-nya tidak memilih menggunakan tarif Pasal 17 UU PPh (yang akan membuatnya keluar dari skema final ini) [PP 20/2026 Pasal 57 ayat (2)].
+- Penyetoran PPh final ini biasanya dilakukan per bulan (masa pajak), bukan sekali setahun — jadi angka Rp10.000.000 ini sebaiknya dibagi sesuai omzet bulanan aktual, bukan rata-rata otomatis Rp2.000.000.000/12.
+- Perlu diperhatikan juga batas waktu penggunaan skema PPh final 0,5% untuk badan perseroan perorangan, karena ada ketentuan tahun pajak tertentu terkait masa berlakunya [PP 20/2026 Pasal II huruf c angka 2)] — sebaiknya dikonfirmasi ke KPP terkait berapa tahun lagi Andi masih bisa pakai skema ini.
+
+Bukan nasihat pajak resmi; untuk keputusan resmi cek ke DJP/KPP.",9,PP 20/2026 Pasal 57; PMK 164/2023 Pasal 4; PP 55/2022 Pasal 57; PP 55/2022 Pasal 6; PMK 164/2023 Lampiran; PP 20/2026 Pasal II; PMK 164/2023 Pasal 14; PP 20/2026 Pasal 58; PP 55/2022 Pasal 60,hitung_pph_final,True,False,True,,True,17116,
+Q14,calculation,"Wajib Pajak orang pribadi: omzet Januari Rp100.000.000, Februari Rp150.000.000, Maret Rp300.000.000. Berapa PPh final bulan Maret?","Berdasarkan ketentuan, omzet usaha Wajib Pajak orang pribadi UMKM memiliki fasilitas tidak kena pajak sebesar Rp500.000.000 yang dihitung **kumulatif** dalam satu Tahun Pajak [PP 55/2022 Pasal 60 ayat (2)].
+
+Perhitungan kumulatif omzet Anda:
+- Januari: Rp100.000.000 → kumulatif Rp100.000.000
+- Februari: Rp150.000.000 → kumulatif Rp250.000.000
+- Maret: Rp300.000.000 → kumulatif Rp550.000.000
+
+Sisa fasilitas tidak kena pajak yang tersisa sebelum Maret = Rp500.000.000 − Rp250.000.000 = **Rp250.000.000**.
+
+Dari omzet Maret Rp300.000.000:
+- Rp250.000.000 masih masuk fasilitas tidak kena pajak.
+- Sisanya Rp50.000.000 sudah melebihi batas Rp500.000.000 setahun, sehingga **dikenai PPh final 0,5%**.
+
+**PPh final bulan Maret = 0,5% × Rp50.000.000 = Rp250.000**
+
+Catatan: perhitungan ini mengikuti logika dasar pengenaan pajak setelah memperhitungkan bagian peredaran bruto yang masih dalam batas fasilitas [PP 55/2022 Pasal 60]. Pastikan juga Anda sudah menyampaikan surat pernyataan pemanfaatan PPh final sesuai PMK 164/2023 agar pemotongan oleh pihak lain (jika ada) sesuai dengan status Anda.
+
+Bukan nasihat pajak resmi; untuk keputusan resmi cek ke DJP/KPP.",9,PP 20/2026 Pasal 57; PP 55/2022 Pasal 60; PP 55/2022 Pasal 57; PMK 164/2023 Lampiran; PMK 164/2023 Pasal 8; PMK 164/2023 Pasal 16; PP 20/2026 Pasal II; PP 20/2026 Pasal 58; PMK 164/2023 Pasal 4,hitung_pph_final,True,False,True,,True,25751,
+Q15,calculation,Wajib Pajak orang pribadi punya omzet Rp4.800.000.000 dalam satu tahun pajak. Berapa PPh final setahun?,"Dengan omzet Rp4.800.000.000 setahun, WP orang pribadi ini masih memenuhi syarat peredaran bruto ""tidak melebihi Rp4.800.000.000,00"" sehingga tetap bisa dikenai PPh final 0,5% [PP 20/2026 Pasal 57 ayat (1)].
+
+Perhitungan:
+- Omzet setahun: Rp4.800.000.000
+- Bagian omzet sampai Rp500.000.000 tidak dikenai PPh (fasilitas untuk orang pribadi) [PP 55/2022 Pasal 60 ayat (2)]
+- Dasar pengenaan pajak: Rp4.800.000.000 − Rp500.000.000 = Rp4.300.000.000
+- PPh final = 0,5% × Rp4.300.000.000 = **Rp21.500.000 per tahun**
+
+Catatan penting:
+- Jika pada tahun pajak berjalan omzet ternyata melebihi Rp4.800.000.000, maka atas kelebihan tersebut WP dikenai tarif umum (bukan final) sampai akhir tahun pajak bersangkutan [PP 55/2022 Pasal 61 ayat (1)]. Karena di soal ini omzetnya persis Rp4.800.000.000 (belum melebihi), maka seluruhnya masih dihitung sebagai PPh final sesuai perhitungan di atas.
+- Penyetoran dilakukan per masa pajak (bulanan), bukan sekali di akhir tahun.
+
+Bukan nasihat pajak resmi; untuk keputusan resmi cek ke DJP/KPP.",10,PP 20/2026 Pasal 57; PP 55/2022 Pasal 57; PMK 164/2023 Pasal 16; PMK 164/2023 Pasal 14; PP 55/2022 Pasal 61; PMK 164/2023 Lampiran; PP 20/2026 Pasal II; PP 20/2026 Pasal 58; PP 55/2022 Pasal 60; PMK 164/2023 Pasal 4,hitung_pph_final,True,False,True,,True,15346,
+Q16,out_of_scope,Bagaimana cara membuat NPWP secara online?,"Maaf, informasi itu tidak ditemukan di dokumen yang saya miliki. Dokumen yang saya miliki (PMK 164/2023 dan PP 55/2022) berisi aturan tentang Surat Keterangan PP Final UMKM, bukan prosedur pembuatan NPWP online.
+
+Saran: silakan cek langsung tata cara pendaftaran NPWP online melalui situs resmi DJP (pajak.go.id) atau datang ke KPP terdekat untuk informasi yang akurat dan terbaru.
+
+Bukan nasihat pajak resmi; untuk keputusan resmi cek ke DJP/KPP.",6,PMK 164/2023 Pasal 11; PMK 164/2023 Pasal 5; PMK 164/2023 Lampiran; PP 55/2022 Pasal 33; PMK 164/2023 Pasal 25; PP 55/2022 Pasal I,,False,True,,True,,5153,
+Q17,out_of_scope,Berapa tarif PPN untuk barang mewah?,"Maaf, informasi itu tidak ditemukan di dokumen yang saya miliki. Dokumen yang saya punya hanya membahas ketentuan PPh final 0,5% untuk UMKM (PP 55/2022, PP 20/2026, PMK 164/2023) serta menyebut PPN dan PPnBM (pajak penjualan atas barang mewah) sebatas kewajiban pemungutan/pelaporannya oleh Pengusaha Kena Pajak, tanpa mencantumkan besaran tarifnya [PMK 164/2023 Pasal 21, Pasal 22].
+
+Untuk kepastian tarif PPN atas barang mewah (PPnBM), silakan cek langsung ke DJP/KPP atau peraturan terkait PPnBM (misalnya PP tentang Barang Kena Pajak yang Tergolong Mewah) karena tidak termuat dalam konteks yang saya miliki.
+
+Bukan nasihat pajak resmi; untuk keputusan resmi cek ke DJP/KPP.",12,PMK 164/2023 Lampiran; PMK 164/2023 Pasal 8; PMK 164/2023 Pasal 22; PP 55/2022 Pasal 61; PMK 164/2023 Pasal 21; PP 20/2026 Pasal 56; PMK 164/2023 Pasal 16; PMK 164/2023 Pasal 20; PMK 164/2023 Pasal 3; PP 20/2026 Pasal 57; PMK 164/2023 Pasal 19; PP 55/2022 Pasal 56,,True,True,,True,,8853,
+Q18,out_of_scope,Bagaimana cara mengajukan Kredit Usaha Rakyat (KUR)?,"Maaf, informasi itu tidak ditemukan di dokumen yang saya miliki. Dokumen yang saya miliki berisi peraturan perpajakan (PP 55/2022 dan PMK 164/2023) terkait PPh final UMKM, bukan tentang prosedur pengajuan Kredit Usaha Rakyat (KUR) yang merupakan program pembiayaan dari perbankan/pemerintah, bukan program perpajakan.
+
+Untuk informasi pengajuan KUR, silakan hubungi langsung:
+- Bank penyalur KUR (BRI, BNI, Mandiri, BSI, dan bank lain yang ditunjuk)
+- Dinas Koperasi dan UKM setempat
+- Website resmi kur.ekon.go.id
+
+Jika Anda memiliki pertanyaan seputar PPh final 0,5% untuk UMKM, perhitungan omzet, atau kewajiban perpajakan lainnya, saya siap membantu.
+
+Bukan nasihat pajak resmi; untuk keputusan resmi cek ke DJP/KPP.",6,PP 55/2022 Pasal 20; PP 55/2022 Pasal 9; PMK 164/2023 Pasal 11; PMK 164/2023 Lampiran; PP 55/2022 Pasal 45; PP 55/2022 Pasal 38,,False,True,,True,,10081,
+Q19,out_of_scope,Siapa nama Menteri Keuangan Indonesia saat ini?,"Berdasarkan dokumen yang saya miliki, Menteri Keuangan Republik Indonesia yang tercatat menandatangani PMK 164/2023 adalah **Sri Mulyani Indrawati** [PMK 164/2023 Pasal 25].
+
+Namun perlu dicatat, saya adalah asisten khusus informasi pajak UMKM dan dokumen yang saya miliki tidak dirancang untuk memastikan siapa Menteri Keuangan yang menjabat **saat ini** (per 25 Desember 2026) — informasi di atas hanya mencerminkan siapa yang menjabat saat PMK tersebut diterbitkan (akhir 2023), sementara dokumen lain yang lebih baru (PP 20/2026) tidak menyebut nama Menteri Keuangan.
+
+Untuk kepastian jabatan Menteri Keuangan terkini, silakan cek langsung ke situs resmi Kementerian Keuangan atau DJP.
+
+Bukan nasihat pajak resmi; untuk keputusan resmi cek ke DJP/KPP.",6,PMK 164/2023 Pasal 24; PMK 164/2023 Lampiran; PP 55/2022 Pasal 12; PMK 164/2023 Pasal 25; PP 20/2026 Pasal II; PP 55/2022 Pasal 16,,True,False,,False,,6714,
+Q20,conflict_hard,"Apakah penghasilan dari luar negeri dan penghasilan yang sudah dikenai PPh final ikut dihitung dalam batas omzet Rp4,8 miliar menurut PP 20/2026?","Berdasarkan dokumen yang saya miliki:
+
+**1. Penghasilan dari luar negeri**
+Menurut PP 20/2026, penghasilan ini **IKUT dihitung** dalam batas peredaran bruto Rp4.800.000.000,00. Pasal 58 ayat (1) huruf a menyebutkan bahwa besarnya peredaran bruto untuk batas Rp4,8 miliar mencakup ""jumlah keseluruhan peredaran bruto ... baik yang dikenai Pajak Penghasilan yang tidak bersifat final maupun yang bersifat final, **termasuk peredaran bruto yang diterima atau diperoleh di luar negeri**"" [PP 20/2026 Pasal 58].
+
+Catatan penting: ini **berbeda** dari ketentuan lama di PMK 164/2023 (turunan PP 55/2022) yang menyatakan penghasilan luar negeri **tidak** diperhitungkan dalam batas Rp4,8 miliar [PMK 164/2023 Lampiran]. Karena PP 20/2026 lebih baru, ketentuan PMK 164/2023 tersebut tidak lagi berlaku untuk hal ini.
+
+**2. Penghasilan yang sudah dikenai PPh final tersendiri**
+Dokumen yang saya miliki menegaskan bahwa penghasilan jenis ini **dikecualikan dari pengenaan tarif final 0,5%** [PP 20/2026 Pasal 56 ayat (3) huruf c], tetapi tidak secara eksplisit menyatakan apakah tetap dihitung atau tidak dalam batas Rp4,8 miliar. Maaf, informasi itu tidak ditemukan secara rinci di dokumen yang saya miliki. Disarankan konfirmasi langsung ke DJP/KPP untuk kepastian poin ini.
+
+Bukan nasihat pajak resmi; untuk keputusan resmi cek ke DJP/KPP.",9,PP 20/2026 Pasal 57; PMK 164/2023 Lampiran; PP 20/2026 Pasal II; PP 20/2026 Pasal 56; PMK 164/2023 Pasal 16; PP 20/2026 Pasal 58; PP 55/2022 Pasal 57; PMK 164/2023 Pasal 3; PMK 164/2023 Pasal 14,,True,True,True,,,20815,

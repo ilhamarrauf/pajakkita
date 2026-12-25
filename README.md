@@ -16,13 +16,13 @@ Model AI umum menjawab dari "hafalan" yang bisa kedaluwarsa (misalnya masih meng
 
 ## Rencana Fitur
 
-- [ ] **Retrieval (RAG)** — cari paragraf/pasal relevan dari dokumen resmi
-- [ ] **Chain** — susun jawaban berdasarkan konteks + sitasi (nama aturan + pasal)
+- [x] **Retrieval (RAG)** — cari paragraf/pasal relevan dari dokumen resmi
+- [x] **Chain** — susun jawaban berdasarkan konteks + sitasi (nama aturan + pasal)
 - [ ] **Memory** — ingat pertanyaan sebelumnya untuk follow-up
 - [ ] **Tool kalkulator PPh final** — hitung 0,5% x (omzet - 500 juta) untuk OP; cek batas Rp4,8 M/tahun
-- [ ] **Guardrail** — tolak jawaban di luar dokumen: "tidak ditemukan di dokumen"
-- [ ] **UI Streamlit** — chat + daftar sumber
-- [ ] **Evaluasi** — 20 soal uji (in-scope + out-of-scope), akurasi jawaban, ketepatan sitasi, perilaku menolak
+- [x] **Guardrail** — prompt menolak jawaban di luar dokumen: "tidak ditemukan di dokumen"
+- [x] **UI Streamlit** — chat + daftar sumber
+- [ ] **Evaluasi** — 20 soal uji penuh (in-scope + out-of-scope), akurasi jawaban, ketepatan sitasi, perilaku menolak
 
 ## Sumber Data (rencana)
 
@@ -38,8 +38,8 @@ Dokumen resmi publik, disimpan dengan tanggal unduh & tanggal berlaku:
 
 - Python 3.14
 - LangChain + `langchain-openai` (endpoint OpenAI-compatible Kenari: `https://kenari.id/v1`)
-- Embedding: `text-embedding-3-small` (via Kenari)
-- Streamlit untuk UI (nanti)
+- Embedding: `sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2` via `fastembed` (lokal, gratis; default) — bisa diganti `text-embedding-3-small` via Kenari lewat `EMBEDDING_BACKEND=kenari` (butuh saldo)
+- Streamlit untuk UI
 - Git / GitHub untuk kode
 
 ## Cara Menjalankan (tahap setup)
@@ -54,6 +54,22 @@ Dokumen resmi publik, disimpan dengan tanggal unduh & tanggal berlaku:
    ```
 
 Kalau langkah [1/3] dan [2/3] mengeluarkan OK, koneksi LLM sudah siap untuk tahap berikutnya (retrieval).
+
+## Cara Menjalankan Aplikasi
+
+1. Bangun index dokumen (sekali saja; model embedding lokal ~220 MB akan diunduh otomatis ke `~/.cache/pajakkita_fastembed`):
+   ```bash
+   .venv\Scripts\python.exe src\retrieval.py
+   ```
+2. Jalankan UI Streamlit:
+   ```bash
+   .venv\Scripts\python.exe -m streamlit run src\app.py
+   ```
+3. Buka alamat lokal yang muncul di terminal (biasanya `http://localhost:8501`).
+4. (Opsional) Cek kualitas retrieval saja tanpa LLM:
+   ```bash
+   .venv\Scripts\python.exe src\test_retrieval.py
+   ```
 
 ## Struktur Folder
 

@@ -36,6 +36,7 @@ LOCAL_EMBED_MODEL = os.getenv(
 CHUNK_SIZE = int(os.getenv("CHUNK_SIZE", "550"))
 CHUNK_OVERLAP = int(os.getenv("CHUNK_OVERLAP", "80"))
 TOP_K = int(os.getenv("TOP_K", "6"))
+CONTEXT_K = int(os.getenv("CONTEXT_K", "9"))
 
 # Metadata per dokumen sumber. Kunci = nama file di data/text/ tanpa .txt
 DOC_META = {

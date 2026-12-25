@@ -28,6 +28,7 @@ from rank_bm25 import BM25Okapi
 from config import (
     CHUNK_OVERLAP,
     CHUNK_SIZE,
+    CONTEXT_K,
     DOC_BOOST,
     DOC_META,
     HYBRID_ALPHA,
@@ -416,7 +417,7 @@ class LocalRetriever(BaseRetriever):
         run_manager: Any = None,
     ) -> list[Document]:
         docs: list[Document] = []
-        for hit in search(query, k=self.k):
+        for hit in search_multi(expand_queries(query), k=self.k):
             docs.append(
                 Document(
                     page_content=hit["text"],
@@ -424,6 +425,39 @@ class LocalRetriever(BaseRetriever):
                 )
             )
         return docs
+
+
+def expand_queries(question: str) -> list[str]:
+    """Variasi query sederhana (multi-query) supaya pasal pendukung ikut terambil."""
+    q = question.strip()
+    lower = q.lower()
+    variants = [q]
+
+    tax_terms = ("pajak", "pph", "omzet", "peredaran", "penghasilan", "tarif", "umkm", "setor", "bayar")
+    if any(t in lower for t in tax_terms):
+        variants.append(q + " tarif PPh final 0,5% UMKM")
+        variants.append(q + " pengurangan Rp500 juta dan batas omzet Rp4,8 miliar")
+
+    if any(t in lower for t in ("lunasi", "melunasi", "setor", "menyetor", "bayar", "membayar")):
+        variants.append(q + " tata cara penyetoran pelunasan PPh final")
+
+    return list(dict.fromkeys(variants))
+
+
+def search_multi(queries: list[str], k: int = TOP_K, max_total: int = CONTEXT_K) -> list[dict[str, Any]]:
+    """Gabungkan hasil beberapa variasi query; tiap pasal maksimal satu chunk."""
+    best: dict[tuple[str, str], dict[str, Any]] = {}
+    order: list[tuple[str, str]] = []
+    for q in queries:
+        for hit in search(q, k=k):
+            m = hit["metadata"]
+            key = (str(m["doc_label"]), str(m["pasal"]))
+            if key not in best:
+                best[key] = hit
+                order.append(key)
+            elif hit["score"] > best[key]["score"]:
+                best[key] = hit
+    return [best[key] for key in order[:max_total]]
 
 
 if __name__ == "__main__":

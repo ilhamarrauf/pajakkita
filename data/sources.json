@@ -1,0 +1,41 @@
+[
+  {
+    "id": "pp_55_2022",
+    "title": "PP No. 55 Tahun 2022 tentang Penyesuaian Pengaturan di Bidang Pajak Penghasilan",
+    "issuer": "Pemerintah Pusat / Kemenkeu",
+    "year": 2022,
+    "type": "Peraturan Pemerintah",
+    "url": "https://jdih.kemenkeu.go.id/api/download/cab6ec99-3dbc-47c6-adbf-ea5f0f7117d6/55TAHUN2022PP.pdf",
+    "filename": "PP_55_2022.pdf",
+    "status": "Diubah oleh PP 20/2026; tetap berlaku untuk bagian yang tidak diubah",
+    "local_file": "data/raw/PP_55_2022.pdf",
+    "size_bytes": 13014729,
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "pp_20_2026",
+    "title": "PP No. 20 Tahun 2026 tentang Perubahan atas PP No. 55 Tahun 2022",
+    "issuer": "Pemerintah Pusat / Kemenkeu",
+    "year": 2026,
+    "type": "Peraturan Pemerintah",
+    "url": "https://jdih.kemenkeu.go.id/api/download/d057ff82-50e7-4127-b66b-f704a36f071d/2026pp020.pdf",
+    "filename": "PP_20_2026.pdf",
+    "status": "Berlaku sejak 22 April 2026",
+    "local_file": "data/raw/PP_20_2026.pdf",
+    "size_bytes": 642533,
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "pmk_164_2023",
+    "title": "PMK No. 164 Tahun 2023 tentang Tata Cara Pengenaan PPh atas Penghasilan dari Usaha Wajib Pajak dengan Peredaran Bruto Tertentu",
+    "issuer": "Kementerian Keuangan",
+    "year": 2023,
+    "type": "Peraturan Menteri Keuangan",
+    "url": "https://jdih.kemenkeu.go.id/api/download/a99b8e80-9694-46ab-8de1-63c2484aa636/2023pmkeuangan164.pdf",
+    "filename": "PMK_164_2023.pdf",
+    "status": "Berlaku sejak 29 Desember 2023",
+    "local_file": "data/raw/PMK_164_2023.pdf",
+    "size_bytes": 3798779,
+    "accessed": "2026-12-25"
+  }
+]

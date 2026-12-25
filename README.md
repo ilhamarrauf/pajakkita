@@ -35,7 +35,7 @@ Chain (src/chain.py)
    │     ├─ RRF fusion, maks 1 chunk/pasal
    │     └─ neighbor chunk (ayat lanjutan)
    ├─ prompt anti-halusinasi + sitasi
-   ├─ LLM (Claude Sonnet 5 via Kenari) + tool hitung_pph_final
+   ├─ LLM (DeepSeek v4.1 Flash via Kenari) + tool hitung_pph_final
    └─ jawaban + daftar sumber
 ```
 
@@ -43,15 +43,15 @@ Chain (src/chain.py)
 
 **Retrieval (16 soal ber-sumber, 482 chunk):** Hit@1 50% · Hit@3 62.5% · Hit@5 93.8% · Hit@6 **100%** (dengan boost dokumen & RRF).
 
-**End-to-end chain (20 soal, model Claude Sonnet 5):**
+**End-to-end chain (20 soal, model `deepseek-v4-1-flash-1214`):**
 
 | Metrik | Hasil |
 |---|---|
 | Error | 0/20 |
 | Jawaban in-scope menyertakan sitasi | 16/16 |
 | Soal hitungan (Q11–Q15) angka benar | 5/5 |
-| Soal di luar dokumen ditolak | 3/4 penuh, 1/4 (Q19) menjawab info historis + menegaskan tidak bisa memastikan kondisi saat ini |
-| Rata-rata latency | ±14.7 detik |
+| Soal di luar dokumen ditolak | 4/4 |
+| Rata-rata latency | ±9.9 detik |
 
 Catatan: test set kecil (20 soal) dan dipakai untuk tuning, jadi angka ini adalah evaluasi awal, bukan klaim generalisasi.
 
@@ -60,7 +60,7 @@ Catatan: test set kecil (20 soal) dan dipakai untuk tuning, jadi angka ini adala
 - Python 3.14, FastAPI, Uvicorn
 - LangChain (`langchain-core`, `langchain-openai`)
 - Embedding lokal: `fastembed` + `sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2` (default lokal); bisa diganti `text-embedding-3-small` via Kenari (`EMBEDDING_BACKEND=kenari`, butuh saldo).
-- LLM: `claude-sonnet-5` via [Kenari](https://kenari.id) (endpoint OpenAI-compatible).
+- LLM: `deepseek-v4-1-flash-1214` via [Kenari](https://kenari.id) (endpoint OpenAI-compatible).
 - Retrieval: `rank-bm25` + numpy cosine.
 - Frontend: HTML/CSS/JS custom + `marked` (markdown lokal di `web/vendor/`).
 
@@ -95,7 +95,7 @@ Versi Streamlit lama masih ada di `src/app.py` (tidak dipakai untuk demo utama).
 - Environment variables di Vercel:
   - `KENARI_API_KEY` (secret)
   - `KENARI_BASE_URL=https://kenari.id/v1`
-  - `KENARI_MODEL=claude-sonnet-5`
+  - `KENARI_MODEL=deepseek-v4-1-flash-1214`
   - `EMBEDDING_BACKEND=kenari`
   - `KENARI_EMBED_MODEL=text-embedding-3-small`
   - `CONTEXT_K=12`, `TOP_K=6`

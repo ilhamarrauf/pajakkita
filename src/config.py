@@ -19,7 +19,7 @@ SOURCES_PATH = DATA_DIR / "sources.json"
 
 KENARI_API_KEY = os.getenv("KENARI_API_KEY", "").strip()
 KENARI_BASE_URL = os.getenv("KENARI_BASE_URL", "https://kenari.id/v1").strip()
-KENARI_MODEL = os.getenv("KENARI_MODEL", "claude-sonnet-5").strip()
+KENARI_MODEL = os.getenv("KENARI_MODEL", "deepseek-v4-1-flash-1214").strip()
 KENARI_EMBED_MODEL = os.getenv("KENARI_EMBED_MODEL", "text-embedding-3-small").strip()
 
 # Hybrid retrieval: alpha = bobot cosine; sisanya bobot BM25 (keyword)

@@ -1,0 +1,9 @@
+{
+  "num_chunks": 482,
+  "dim": 1536,
+  "embed_backend": "kenari",
+  "embed_model": "text-embedding-3-small",
+  "chunk_size": 550,
+  "chunk_overlap": 80,
+  "built_at": "2026-12-25T18:40:44"
+}

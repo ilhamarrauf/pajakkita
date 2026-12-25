@@ -11,12 +11,11 @@ __pycache__/
 venv/
 .ipynb_checkpoints/
 
-# Data & index (dokumen besar jangan di-commit; simpan link di README)
+# Data mentah besar (PDF) jangan di-commit; simpan link di README
+# CATATAN: index/ IKUT di-commit supaya deploy Vercel tinggal pakai.
 data/raw/*
 !data/raw/.gitkeep
-index/
 *.faiss
-*.npy
 *.parquet
 
 # Demo video besar (upload terpisah / link di README)
